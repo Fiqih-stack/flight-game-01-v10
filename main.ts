@@ -1,3 +1,5 @@
+// Harbour Run v10: written fresh from the v10 spec in its own session —
+// no file, function, or line was carried over from v1–v9.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
